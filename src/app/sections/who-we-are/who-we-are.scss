@@ -1,0 +1,68 @@
+.who-we-are {
+  padding: 80px 0;
+  background: #f9f9f9;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 140px;
+}
+
+.image-box img {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 12px;
+}
+
+.text-box {
+  flex: 1;
+}
+
+.text-box h2 {
+  font-size: 24px;        /* bigger */
+  font-weight: 800;       /* bold */
+ color: #0b3d2e;          /* black */
+  letter-spacing: 3px;    /* slightly premium spacing */
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+.text-box h3 {
+  font-size: 20px;
+  margin: 10px 0 15px;
+  color: #222;
+  line-height: 1.4;
+}
+
+.text-box p {
+  color: #666;
+  line-height: 1.6;
+}
+
+.text-box ul {
+  margin-top: 15px;
+  padding-left: 18px;
+}
+
+.text-box ul li {
+  margin-bottom: 8px;
+  color: #444;
+}
+
+
+.who-image {
+  text-align: center;
+
+  img {
+    width: 100%;
+    max-width: 650px;  // increased from 520px
+    display: block;
+    margin: 0 auto;
+    transform: scale(1.15);
+  }
+}
+

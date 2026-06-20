@@ -1,0 +1,104 @@
+<section class="services-page">
+
+  <div class="services-hero">
+    <div class="container">
+
+      <span class="page-badge">
+        Our Services – Purpose
+      </span>
+
+      <h1>
+        Healthcare Beyond Boundaries
+      </h1>
+
+      <p>
+        At Healthcare Beyond Boundaries, our purpose is to transform the traditional
+        healthcare system into a smart, connected, and intelligent digital ecosystem
+        that delivers faster care, better decisions, and improved patient outcomes.
+      </p>
+
+    </div>
+  </div>
+
+  <div class="container">
+
+    <div class="mission-card">
+      <h2>We Are Rebuilding Healthcare</h2>
+
+      <p>
+        We are not just digitizing healthcare — we are rebuilding how healthcare is
+        delivered, managed, and experienced.
+      </p>
+
+      <p>
+        Our mission is to eliminate delays, reduce inefficiencies, and connect every
+        part of the healthcare network into a single, seamless platform.
+      </p>
+    </div>
+
+    <div class="section-heading">
+      <h2>What Our Services Are Designed To Achieve</h2>
+      <div class="heading-line"></div>
+    </div>
+
+    <div class="services-grid">
+
+      @for (item of achievements; track item.title) {
+        <div class="service-card">
+
+          <div class="service-icon">
+            {{ item.icon }}
+          </div>
+
+          <h3>
+            {{ item.title }}
+          </h3>
+
+          <p>
+            {{ item.description }}
+          </p>
+
+        </div>
+      }
+
+    </div>
+
+    <div class="core-purpose">
+      <div class="purpose-left">
+        <span>Our Core Purpose</span>
+
+        <h2>
+          Building a future-ready healthcare ecosystem.
+        </h2>
+      </div>
+
+      <div class="purpose-right">
+        <p>
+          To build a future-ready healthcare ecosystem that is intelligent,
+          connected, and designed to save lives while improving care quality
+          and operational efficiency.
+        </p>
+      </div>
+    </div>
+
+    <div class="vision-section">
+
+      <h2>Vision Statement</h2>
+
+      <p>A world where healthcare is:</p>
+
+      <div class="vision-list">
+
+        @for (item of visionItems; track item) {
+          <div class="vision-pill">
+            {{ item }}
+          </div>
+        }
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>

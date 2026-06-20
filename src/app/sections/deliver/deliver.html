@@ -1,0 +1,29 @@
+<section class="deliver-section">
+  <div class="container">
+
+    <div class="deliver-heading">
+      <h2>What We Deliver</h2>
+      <div class="heading-line"></div>
+    </div>
+
+    <div class="deliver-wrapper">
+
+      @for (item of deliverItems; track item.title; let i = $index) {
+        <div class="deliver-row">
+
+          <div class="deliver-icon" [class]="'icon-' + i">
+            <span>{{ item.icon }}</span>
+          </div>
+
+          <div class="deliver-text">
+            <h3>{{ item.title }}</h3>
+            <p>{{ item.description }}</p>
+          </div>
+
+        </div>
+      }
+
+    </div>
+
+  </div>
+</section>

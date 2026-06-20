@@ -1,0 +1,98 @@
+<section class="contact-page">
+
+  <div class="contact-hero">
+
+    <div class="container">
+
+      <span>Contact Us</span>
+
+      <h1>Connect With Our Care Team</h1>
+
+      <p>
+        The Contact Us section ensures that patients, partners,
+        and organizations can easily reach the healthcare support team
+        for assistance, emergencies, or inquiries.
+      </p>
+
+    </div>
+
+  </div>
+
+  <div class="container">
+
+    <div class="contact-wrapper">
+
+      <div class="contact-form-card">
+
+        <h2>Send Us A Message</h2>
+
+        <form>
+
+          <input
+            type="text"
+            placeholder="Your Name">
+
+          <input
+            type="email"
+            placeholder="Email Address">
+
+          <input
+            type="text"
+            placeholder="Subject">
+
+          <textarea
+            rows="5"
+            placeholder="Write your message">
+          </textarea>
+
+          <button type="button">
+            Submit Request
+          </button>
+
+        </form>
+
+      </div>
+
+      <div class="contact-info">
+
+        @for(item of contactItems; track item.title){
+
+          <div class="info-card">
+
+            <div class="icon">
+              {{ item.icon }}
+            </div>
+
+            <h3>
+              {{ item.title }}
+            </h3>
+
+            <p>
+              {{ item.description }}
+            </p>
+
+          </div>
+
+        }
+
+      </div>
+
+    </div>
+
+    <div class="contact-banner">
+
+      <h2>
+        Your Health. Our Priority.
+      </h2>
+
+      <p>
+        Healthcare Beyond Boundaries acts as a direct communication bridge
+        between users and healthcare providers, ensuring faster support,
+        better accessibility, and continuous care.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>

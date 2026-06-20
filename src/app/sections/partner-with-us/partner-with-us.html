@@ -1,0 +1,55 @@
+<section class="partner-section">
+  <div class="container">
+
+    <div class="partner-card">
+
+      <div class="partner-left">
+        <span class="small-title">Why Partner With Us</span>
+
+        <h2>
+          More Than a Vendor.
+          <br>
+          A Strategic Healthcare Partner.
+        </h2>
+
+        <p>
+          We work alongside healthcare organizations to help them achieve
+          sustainable growth, operational efficiency, and better patient outcomes.
+        </p>
+
+        <button class="partner-btn">
+          Become a Partner
+        </button>
+      </div>
+
+      <div class="partner-right">
+
+        <div class="benefit-box">
+          <h3>Benefits of Partnering</h3>
+
+          <div class="benefit-list">
+            @for (item of benefits; track item) {
+              <div class="benefit-item">
+                <span>✓</span>
+                <p>{{ item }}</p>
+              </div>
+            }
+          </div>
+        </div>
+
+        <div class="designed-box">
+          <h3>Designed For</h3>
+
+          <div class="tag-list">
+            @for (item of designedFor; track item) {
+              <span>{{ item }}</span>
+            }
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>

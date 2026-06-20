@@ -1,0 +1,187 @@
+.hero-section {
+  padding: 30px 0;
+}
+
+.hero-card {
+
+  background: linear-gradient(
+    135deg,
+    #36a8b7 0%,
+    #6dc0c9 50%,
+    #36a8b7 100%
+  );
+
+  border-radius: 60px;
+
+  min-height: 650px;
+
+  padding: 80px;
+
+  overflow: hidden;
+}
+
+.hero-content {
+  color: white;
+}
+
+.hero-badge {
+
+  display: inline-block;
+
+  background: rgba(255,255,255,.7);
+
+  color: #006d78;
+
+  padding: 10px 22px;
+
+  border-radius: 40px;
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+  margin-bottom: 40px;
+}
+
+.hero-content h1 {
+
+  font-size: 4rem;
+
+  font-weight: 800;
+
+  line-height: 1.1;
+
+  margin-bottom: 30px;
+}
+
+.hero-content span {
+  color: #006d78;
+}
+
+.hero-content p {
+
+  font-size: 1.3rem;
+
+  line-height: 1.8;
+
+  max-width: 600px;
+
+  margin-bottom: 40px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.btn-demo {
+
+  background: white;
+
+  color: #0a707c;
+
+  border-radius: 50px;
+
+  padding: 16px 35px;
+
+  font-weight: 700;
+}
+
+.btn-demo:hover {
+  background: #f8f8f8;
+}
+
+.btn-partner {
+
+  border: 2px solid #ff4d4d;
+
+  color: white;
+
+  border-radius: 50px;
+
+  padding: 16px 35px;
+
+  font-weight: 700;
+}
+
+.hero-image {
+  text-align: center;
+}
+
+.hero-image img {
+  max-width: 100%;
+}
+
+@media (max-width: 991px) {
+
+  .hero-card {
+    padding: 40px;
+    border-radius: 30px;
+  }
+
+  .hero-content h1 {
+    font-size: 2.8rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+}
+
+
+.form-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.popup-form {
+  width: 430px;
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 35px;
+  position: relative;
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.35);
+
+  h2 {
+    color: #006873;
+    font-weight: 850;
+    margin-bottom: 24px;
+    text-align: center;
+  }
+
+  input,
+  textarea {
+    width: 100%;
+    border: 1px solid #d7e6e6;
+    border-radius: 14px;
+    padding: 14px 16px;
+    margin-bottom: 14px;
+    outline: none;
+  }
+}
+
+.close-btn {
+  position: absolute;
+  top: 14px;
+  right: 18px;
+  border: none;
+  background: transparent;
+  font-size: 28px;
+  color: #006873;
+  cursor: pointer;
+}
+
+.submit-btn {
+  width: 100%;
+  background: #006873;
+  color: #ffffff;
+  border: none;
+  border-radius: 14px;
+  padding: 15px;
+  font-weight: 800;
+}

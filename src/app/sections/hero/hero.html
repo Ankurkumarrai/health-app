@@ -1,0 +1,89 @@
+<section class="hero-section">
+
+  <div class="container">
+
+    <div class="hero-card">
+
+      <div class="row align-items-center">
+
+        <div class="col-lg-6">
+
+          <div class="hero-content">
+
+            <div class="hero-badge">
+              ● 24/7 DIGITAL HEALTH SUPPORT
+            </div>
+
+            <h1>
+              Building the Future of
+              <span>Connected Healthcare</span>
+            </h1>
+
+            <p>
+              Empowering hospitals, laboratories, pharmacies,
+              emergency responders, healthcare professionals,
+              and patients through a unified healthcare ecosystem.
+            </p>
+
+            <div class="hero-buttons">
+
+              <button class="btn btn-demo" (click)="openForm('Request Demo')">
+  Request Demo
+</button>
+
+              <button class="btn btn-partner" (click)="openForm('Become a Partner')">
+  Become a Partner
+</button>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <div class="col-lg-6">
+
+          <div class="hero-image">
+
+            <img
+  src="https://img.sanishtech.com/u/db2b00c76c091b6c312792ad22b17e37.png"
+  alt="Healthcare Team"
+  class="img-fluid">
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+@if (showForm) {
+  <div class="form-overlay">
+
+    <div class="popup-form">
+
+      <button class="close-btn" (click)="closeForm()">×</button>
+
+      <h2>{{ formType }}</h2>
+
+      <input type="text" placeholder="Full Name">
+      <input type="email" placeholder="Email Address">
+      <input type="tel" placeholder="Phone Number">
+      <input type="text" placeholder="Organization Name">
+
+      <textarea rows="4" placeholder="Message"></textarea>
+
+      <button class="submit-btn" (click)="closeForm()">
+        Submit
+      </button>
+
+    </div>
+
+  </div>
+}

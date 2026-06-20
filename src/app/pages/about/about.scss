@@ -1,0 +1,177 @@
+.about-page {
+  background: #f6fbfb;
+}
+
+.about-hero {
+  background: linear-gradient(135deg, #006873, #0d7d89, #18a6b2);
+  padding: 110px 0;
+  text-align: center;
+  color: #ffffff;
+
+  span {
+    display: inline-block;
+    background: rgba(255,255,255,.16);
+    padding: 10px 24px;
+    border-radius: 999px;
+    font-weight: 800;
+    margin-bottom: 24px;
+  }
+
+  h1 {
+    font-size: 54px;
+    font-weight: 900;
+    margin-bottom: 20px;
+  }
+
+  p {
+    font-size: 20px;
+    opacity: .92;
+    margin: 0;
+  }
+}
+
+.overview-card {
+  background: #ffffff;
+  margin: -60px auto 70px;
+  padding: 50px;
+  border-radius: 40px;
+  position: relative;
+  z-index: 2;
+  box-shadow: 0 28px 55px rgba(0, 104, 115, .18);
+
+  h2 {
+    color: #006873;
+    font-size: 34px;
+    font-weight: 850;
+    margin-bottom: 20px;
+  }
+
+  p {
+    color: #455457;
+    font-size: 17px;
+    line-height: 1.8;
+  }
+}
+
+.mission-vision {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  margin-bottom: 70px;
+}
+
+.info-card,
+.wide-section,
+.ecosystem-card,
+.list-card {
+  background: #ffffff;
+  border-radius: 32px;
+  box-shadow:
+    0 22px 42px rgba(0, 104, 115, .12),
+    0 10px 22px rgba(0, 0, 0, .07);
+}
+
+.info-card {
+  padding: 38px;
+
+  h3 {
+    color: #006873;
+    font-size: 28px;
+    font-weight: 850;
+    margin-bottom: 16px;
+  }
+
+  p {
+    color: #455457;
+    font-size: 16px;
+    line-height: 1.75;
+    margin: 0;
+  }
+}
+
+.wide-section {
+  padding: 45px;
+  margin-bottom: 45px;
+
+  h2 {
+    color: #006873;
+    font-size: 32px;
+    font-weight: 850;
+    margin-bottom: 16px;
+  }
+
+  p {
+    color: #455457;
+    font-size: 17px;
+    line-height: 1.8;
+    margin: 0;
+  }
+}
+
+.wide-section.light {
+  background: #eefaf9;
+}
+
+.list-section {
+  margin: 70px 0;
+
+  h2 {
+    text-align: center;
+    color: #006873;
+    font-size: 36px;
+    font-weight: 850;
+    margin-bottom: 40px;
+  }
+}
+
+.list-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.list-card {
+  padding: 28px;
+  color: #455457;
+  font-size: 16px;
+  line-height: 1.7;
+  border-left: 5px solid #6ee7df;
+}
+
+.ecosystem-card {
+  background: linear-gradient(135deg, #006873, #0b8793);
+  color: #ffffff;
+  padding: 55px;
+  border-radius: 42px;
+  margin-bottom: 90px;
+
+  h2 {
+    font-size: 34px;
+    font-weight: 850;
+    margin-bottom: 18px;
+  }
+
+  p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin: 0;
+    color: rgba(255,255,255,.92);
+  }
+}
+
+@media (max-width: 768px) {
+  .about-hero h1 {
+    font-size: 36px;
+  }
+
+  .mission-vision,
+  .list-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .overview-card,
+  .wide-section,
+  .ecosystem-card {
+    padding: 32px 24px;
+  }
+}

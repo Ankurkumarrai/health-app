@@ -1,0 +1,133 @@
+.site-footer {
+  background: #001427;
+  padding: 88px 0 72px;
+  border-radius: 10px 10px 0 0;
+  color: #ffffff;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr 1fr 1fr;
+  gap: 70px;
+}
+
+.footer-brand {
+  h2 {
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: 850;
+    margin-bottom: 24px;
+  }
+
+  p {
+    max-width: 280px;
+    color: #8b9aab;
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 0;
+  }
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+
+  h4 {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 800;
+    margin-bottom: 26px;
+  }
+
+  a {
+    color: #8b9aab;
+    text-decoration: none;
+    font-size: 15px;
+    margin-bottom: 20px;
+    transition: 0.3s ease;
+  }
+
+  a:hover {
+    color: #6ee7df;
+    transform: translateX(4px);
+  }
+}
+
+.footer-divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.16);
+  margin: 28px 0 30px;
+}
+
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  p {
+    color: #8b9aab;
+    font-size: 15px;
+    margin: 0;
+  }
+}
+
+.footer-icons {
+  display: flex;
+  gap: 22px;
+
+  span {
+    color: #8b9aab;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+
+  span:hover {
+    color: #6ee7df;
+    transform: translateY(-3px);
+  }
+}
+
+@media (max-width: 992px) {
+  .footer-content {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 45px;
+  }
+}
+
+@media (max-width: 576px) {
+  .site-footer {
+    padding: 65px 0 45px;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+  }
+}
+
+
+.footer-logo {
+  width: 220px;
+  height: 110px;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 18px;
+  margin-bottom: 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+  }
+}

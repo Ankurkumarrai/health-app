@@ -1,0 +1,158 @@
+.deliver-section {
+  background: #ffffff;
+  padding: 36px 0 40px;
+}
+
+.deliver-heading {
+  text-align: center;
+  margin-bottom: 62px;
+
+  h2 {
+    font-size: 34px;
+    font-weight: 800;
+    color: #006873;
+    margin-bottom: 15px;
+  }
+
+  .heading-line {
+    width: 64px;
+    height: 4px;
+    background: #6ee7df;
+    border-radius: 20px;
+    margin: 0 auto;
+  }
+}
+
+.deliver-wrapper {
+  width: 896px;
+  min-height: 875px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 48px;
+  padding: 64px 64px 42px;
+  box-shadow:
+    0 22px 36px rgba(0, 0, 0, 0.24),
+    0 0 26px rgba(0, 0, 0, 0.10);
+}
+
+.deliver-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  margin-bottom: 65px;
+}
+
+.deliver-icon {
+  width: 58px;
+  height: 58px;
+  min-width: 58px;
+  border-radius: 14px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  span {
+    font-size: 30px;
+    line-height: 1;
+    font-weight: 700;
+  }
+}
+
+.icon-0 {
+  color: #65e5df;
+  box-shadow:
+    0 15px 22px rgba(101, 229, 223, 0.42),
+    0 18px 28px rgba(0, 0, 0, 0.24);
+}
+
+.icon-1 {
+  color: #b9b5ff;
+  box-shadow:
+    0 15px 22px rgba(185, 181, 255, 0.48),
+    0 18px 28px rgba(0, 0, 0, 0.24);
+}
+
+.icon-2 {
+  color: #ffc900;
+  box-shadow:
+    0 15px 22px rgba(255, 201, 0, 0.42),
+    0 18px 28px rgba(0, 0, 0, 0.24);
+}
+
+.icon-3 {
+  color: #65e5df;
+  box-shadow:
+    0 15px 22px rgba(101, 229, 223, 0.42),
+    0 18px 28px rgba(0, 0, 0, 0.24);
+}
+
+.icon-4 {
+  color: #b9b5ff;
+  box-shadow:
+    0 15px 22px rgba(185, 181, 255, 0.48),
+    0 18px 28px rgba(0, 0, 0, 0.24);
+}
+
+.icon-5 {
+  color: #ffc900;
+  box-shadow:
+    0 15px 22px rgba(255, 201, 0, 0.42),
+    0 18px 28px rgba(0, 0, 0, 0.24);
+}
+
+.deliver-text {
+  padding-top: 2px;
+
+  h3 {
+    font-size: 21px;
+    font-weight: 800;
+    color: #006873;
+    margin: 0 0 7px;
+  }
+
+  p {
+    max-width: 720px;
+    font-size: 15px;
+    line-height: 1.55;
+    color: #3f4b4f;
+    margin: 0;
+  }
+}
+
+@media (max-width: 992px) {
+  .deliver-wrapper {
+    width: 100%;
+    min-height: auto;
+    padding: 48px 34px 10px;
+    border-radius: 36px;
+  }
+
+  .deliver-row {
+    margin-bottom: 48px;
+  }
+}
+
+@media (max-width: 576px) {
+  .deliver-heading h2 {
+    font-size: 28px;
+  }
+
+  .deliver-row {
+    gap: 16px;
+  }
+
+  .deliver-icon {
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+  }
+
+  .deliver-text h3 {
+    font-size: 18px;
+  }
+
+  .deliver-text p {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,45 @@
+<section class="culture-section">
+
+  <div class="container">
+
+    <div class="culture-heading">
+
+      <h2>
+        Our Values & Culture
+      </h2>
+
+      <div class="heading-line"></div>
+
+      <p>
+        The principles behind everything we build.
+      </p>
+
+    </div>
+
+    <div class="culture-grid">
+
+      @for(value of values; track value.title){
+
+        <div class="culture-card">
+
+          <div class="culture-icon">
+            {{ value.icon }}
+          </div>
+
+          <h3>
+            {{ value.title }}
+          </h3>
+
+          <p>
+            {{ value.description }}
+          </p>
+
+        </div>
+
+      }
+
+    </div>
+
+  </div>
+
+</section>

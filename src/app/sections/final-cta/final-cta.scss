@@ -1,0 +1,168 @@
+.final-cta-section {
+  padding: 110px 0;
+  background: #ffffff;
+}
+
+.cta-card {
+  background: linear-gradient(
+    135deg,
+    #006873 0%,
+    #0c7f8b 55%,
+    #17a4b1 100%
+  );
+
+  border-radius: 48px;
+
+  padding: 90px 70px;
+
+  text-align: center;
+
+  position: relative;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 35px 65px rgba(0, 104, 115, 0.28),
+    0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.cta-card::before {
+  content: '';
+  position: absolute;
+
+  width: 300px;
+  height: 300px;
+
+  background: rgba(255,255,255,.08);
+
+  border-radius: 50%;
+
+  top: -120px;
+  right: -90px;
+}
+
+.cta-card::after {
+  content: '';
+  position: absolute;
+
+  width: 220px;
+  height: 220px;
+
+  background: rgba(255,255,255,.08);
+
+  border-radius: 50%;
+
+  bottom: -90px;
+  left: -70px;
+}
+
+.cta-content {
+  position: relative;
+  z-index: 2;
+}
+
+.cta-badge {
+  display: inline-block;
+
+  background: rgba(255,255,255,.15);
+
+  color: #ffffff;
+
+  padding: 12px 24px;
+
+  border-radius: 999px;
+
+  font-size: 14px;
+  font-weight: 800;
+
+  margin-bottom: 24px;
+}
+
+.cta-content h2 {
+  color: #ffffff;
+
+  font-size: 48px;
+
+  font-weight: 850;
+
+  line-height: 1.2;
+
+  max-width: 900px;
+
+  margin: 0 auto 24px;
+}
+
+.cta-content p {
+  color: rgba(255,255,255,.92);
+
+  font-size: 18px;
+
+  line-height: 1.8;
+
+  max-width: 850px;
+
+  margin: 0 auto 40px;
+}
+
+.cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.demo-btn {
+  background: #ffffff;
+
+  color: #006873;
+
+  border: none;
+
+  padding: 16px 34px;
+
+  border-radius: 999px;
+
+  font-size: 15px;
+  font-weight: 800;
+
+  box-shadow:
+    0 14px 28px rgba(0,0,0,.12);
+}
+
+.partner-btn {
+  background: transparent;
+
+  color: #ffffff;
+
+  border: 2px solid rgba(255,255,255,.5);
+
+  padding: 16px 34px;
+
+  border-radius: 999px;
+
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.demo-btn:hover,
+.partner-btn:hover {
+  transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+
+  .cta-card {
+    padding: 60px 24px;
+  }
+
+  .cta-content h2 {
+    font-size: 32px;
+  }
+
+  .cta-content p {
+    font-size: 16px;
+  }
+
+  .cta-buttons {
+    flex-direction: column;
+  }
+}

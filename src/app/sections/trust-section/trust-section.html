@@ -1,0 +1,36 @@
+<section class="trust-section">
+  <div class="container">
+
+    <div class="trust-wrapper">
+
+      <div class="trust-left">
+        <span class="trust-label">Trust Section</span>
+
+        <h2>Trusted by Healthcare Leaders</h2>
+
+        <p>
+          Supporting healthcare organizations that are committed to delivering
+          exceptional patient care through innovation and technology.
+        </p>
+      </div>
+
+      <div class="trust-right">
+
+        @for (item of trustItems; track item.title) {
+          <div class="trust-card">
+            <div class="trust-icon">
+              {{ item.icon }}
+            </div>
+
+            <h3>
+              {{ item.title }}
+            </h3>
+          </div>
+        }
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
